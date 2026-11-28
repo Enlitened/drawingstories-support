@@ -37,7 +37,7 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="lede">Last updated 13 November 2026</p>
+  <p class="lede">Last updated 28 November 2026</p>
 
   <p><strong>Your child's drawings stay on your device.</strong> Drawing Stories has no accounts, no analytics, no advertising and no tracking. This policy says exactly what the app does with your family's information.</p>
 
@@ -47,7 +47,7 @@
   <h2>Writing stories</h2>
   <p>To write a story the app sends <strong>text only</strong>: the character's name, kind, pronouns, colours and the traits and wishes chosen for them; the interview questions and your child's answers; the theme you choose and your child's answer to tonight's question; the titles and problems of earlier stories, and how the most recent one began, was solved and ended, so the new one doesn't repeat them; and the age band and story length. <strong>The drawing, voice recordings and your children's profiles are never sent, and nothing else from your story library is.</strong></p>
   <ul>
-    <li><strong>Cloud stories (recommended).</strong> Before the first story, the app asks a parent to choose how stories are written. If they choose cloud stories, after a grown-up answers a question and the app checks with Apple's Declared Age Range, where Apple shares it, that the device isn't signed in with a child's Apple Account, this text goes to our story server and from there to our AI partner, Anthropic, whose model writes the story. Names of people and places in your child's answers are swapped out first, where the app can find them; the names you give the characters are sent as they are.</li>
+    <li><strong>Cloud stories (recommended).</strong> Before the first story, the app asks a parent to choose how stories are written. If they choose cloud stories, after a grown-up answers a question and the app checks with Apple's Declared Age Range, where Apple shares it, that the device isn't signed in with a child's Apple Account, this text goes to our story server and from there to our AI partner, Anthropic, whose model writes the story. Phone numbers, emails and links are taken out, and names of people and places in your child's answers are swapped out, where the app can find them; the names you give the characters are sent as they are.</li>
     <li><strong>Apple Intelligence.</strong> If a parent chooses Apple Intelligence instead, or cloud stories can't be reached, the text goes to Apple's Private Cloud Compute or the story is written on the device itself. Apple processes it under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> and doesn't keep it.</li>
   </ul>
   <p><strong>Our story server</strong> runs on Cloudflare. It doesn't store the story text or your child's words. It sees your device's internet address and an anonymous App Attest key, which proves the request comes from the real app. It keeps only short-lived rate-limit counters (on a one-way hash, not the address itself) and the anonymous key, which it forgets after 180 days unused.</p>
@@ -64,7 +64,16 @@
   <p>To count cloud stories against your plan, the app sends our story server Apple's signed record of your subscription and of any story packs (which plan, when it renews, and an anonymous transaction number; no name or contact details), and a random allowance ID that the app creates and keeps in the device's Keychain, so a reinstall doesn't reset the free stories. The server keeps, for each allowance, only how many stories have been used this month and which purchases have been credited. None of this is linked to who you are, used for tracking or shared with anyone else.</p>
 
   <h2>Children</h2>
-  <p>Drawing Stories is made for parents to use with their children. Story writing that leaves the device uses cloud stories only after a parent chooses them, or Apple Intelligence; purchases and settings sit behind a parental check; and we don't knowingly collect personal information from children beyond the story text described above, which we don't keep.</p>
+  <p>Drawing Stories is an app for parents and other grown-ups to use with their children, not for children to use on their own. The grown-up holding the device asks their child the questions and enters the answers, by typing or by speaking them. Settings, the story-writer choice, sharing and purchases sit behind a parental check, and cloud stories can be turned on only after a grown-up answers a question and, where Apple shares it, Apple's Declared Age Range says the device isn't signed in with an Apple Account for someone under 18.</p>
+  <p>We don't knowingly collect personal information from children, as the US Children's Online Privacy Protection Act (COPPA) defines it:</p>
+  <ul>
+    <li><strong>What leaves the device.</strong> Only the story text listed in "Writing stories", and only to write that night's story. Before it goes, the app removes phone numbers, email addresses and web links, and swaps out the names of people and places it finds. It never sends a drawing, a photo, a voice recording, a profile, a birthday or a location.</li>
+    <li><strong>Who receives it.</strong> Our story server (run on Cloudflare) passes it to Anthropic, whose model writes the story. With Apple Intelligence, Apple's Private Cloud Compute may process it. No one else receives it, and none of it is sold, used for advertising or used to build a profile.</li>
+    <li><strong>How long it's kept.</strong> Our server keeps none of the story text. Anthropic keeps it only for a limited time for safety checks and doesn't train on it. Apple doesn't keep it.</li>
+    <li><strong>Identifiers.</strong> The App Attest key and the random allowance ID are used only to run the service: to prove a request comes from the real app, to limit how often it can ask, and to count stories against a plan. They are never used to contact anyone, to advertise or to track.</li>
+    <li><strong>Your rights.</strong> Everything else stays on your device, where you can review and delete it at any time. You can turn cloud stories off in Settings so that nothing further is sent. Because our server keeps no story text, there is nothing of your child's for us to return or delete, but you can always ask us (below), and we'll answer within 30 days.</li>
+  </ul>
+  <p>If you believe a child has used the app on their own and sent us information, email us and we'll help.</p>
 
   <h2>Diagnostic report</h2>
   <p>To help fix problems, the app keeps a small log of errors it runs into and the crash and hang reports Apple's system gathers for it, on the device only. It holds no drawings, names, answers or stories, and nothing is sent automatically. In Settings &rsaquo; Diagnostic Report you can read the whole report, share or copy it if you choose to send it to us, or delete it.</p>
